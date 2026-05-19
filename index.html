@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лоргон Веллер — Истинный Воин, Мечник и Энтомолог</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Lorgon<span>Official</span></div>
+        <nav>
+            <a href="#about">О герое</a>
+            <a href="#quotes">Цитаты</a>
+            <a href="#compare">Сравнение</a>
+            <a href="#bugs">Коллекция жуков</a>
+            <a href="#interactive">Интерактив</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-tag">Каноничная Истина</span>
+            <h1>Лоргон Веллер</h1>
+            <p class="hero-sub">Лучший мечник на континенте, обладатель пальто Данте и повелитель 120+ жесткокрылых.</p>
+            <div class="hero-actions">
+                <a href="#interactive" class="btn primary">Начать суд</a>
+                <a href="#bugs" class="btn secondary">К жукам! 🪲</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Каноничное Досье</h2>
+            <p class="section-subtitle">Факты, которые Богиня Погребённых лично одобрила.</p>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🗡️</div>
+                    <h3>Лучший мечник</h3>
+                    <p>Сам себя скромно характеризует как непревзойденного мастера клинка. И попробуй поспорить, учитывая его тяжелый нрав и благословение свыше.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🧥</div>
+                    <h3>Безупречный стиль</h3>
+                    <p>Носит шикарное длинное красное пальто, которое (по секрету) было конфисковано у Данте из Devil May Cry ради поддержания максимального уровня крутости.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💀</div>
+                    <h3>Любимчик Богини</h3>
+                    <p>После легендарной резни в Монтхарте и трагической стычки с братом, был воскрешен Богиней Погребённых просто потому, что масштаб устроенного им хаоса пришелся ей по душе.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quotes" class="section dark-tint">
+        <div class="container">
+            <h2 class="section-title">Золотой фонд цитат</h2>
+            <p class="section-subtitle">Сарказм, подколы и суровая правда жизни от Лоргона.</p>
+            
+            <div class="quotes-container">
+                <div class="quote-item">
+                    <p class="quote-text">«Лоргон, следи за языком. Мы вообще-то для тебя жука ловили...»</p>
+                    <span class="quote-author">— Айвен пытается утихомирить брата</span>
+                </div>
+                <div class="quote-item reply">
+                    <p class="quote-text">«Ж-жука? Какого? Что за жук? Где он?!»</p>
+                    <span class="quote-author">— Моментальное исцеление Лоргона при упоминании энтомологии</span>
+                </div>
+                <div class="quote-item">
+                    <p class="quote-text">«Ну что, братец, как там твоя Лиса? Всё еще бегаешь за эльфийским хвостом или Божий сын вспомнил про свои обязанности?»</p>
+                    <span class="quote-author">— Классический бесконечный подкол в адрес Айвена</span>
+                </div>
+                <div class="quote-item dynamic" id="dynamic-quote-block">
+                    <p class="quote-text" id="lorgon-phrase">«Ты противоречишь воле Высшего, но если раскаешься искренне — я подумаю. Возможно. Минут пять.»</p>
+                    <button class="btn-refresh" onclick="nextPhrase()">Сгенерировать еще сарказма ⚔️</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="compare" class="section">
+        <div class="container">
+            <h2 class="section-title">Сравнительный Анализ Величия</h2>
+            <p class="section-subtitle">Почему Лоргон объективно обходит всех остальных по версии Высшего.</p>
+            
+            <div class="table-wrapper">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>Критерий сравнения</th>
+                            <th>Айвен Веллер</th>
+                            <th>Типичный Эльх</th>
+                            <th class="gold-col">Лоргон Веллер</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Отношение к правилам</strong></td>
+                            <td>Балансирует на грани безумия</td>
+                            <td>Живет в лесу, путает Айвена</td>
+                            <td class="gold-col">Сам решает, где воля Высшего</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Главная слабость</strong></td>
+                            <td>Связан обетом не убивать</td>
+                            <td>Легко ловится в ловушки</td>
+                            <td class="gold-col">Теряет дар речи при слове «Руя»</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Реакция на раскаяние</strong></td>
+                            <td>Будет долго рефлексировать</td>
+                            <td>Убежит обратно к Лисе</td>
+                            <td class="gold-col">Прощает, если раскаяние идет от сердца</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Отношение к жукам</strong></td>
+                            <td>Тяжело вздыхает и бьет себя по лбу</td>
+                            <td>Не отличает жука от ветки</td>
+                            <td class="gold-col"><strong>120+ экземпляров, личная гордость</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Связи с высшими силами</strong></td>
+                            <td>Божий сын (старший)</td>
+                            <td>Силы природы и безрассудство</td>
+                            <td class="gold-col">Лично воскрешен Богиней Погребённых</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="bugs" class="section bug-bg">
+        <div class="container text-center">
+            <h2 class="section-title">Великая Энтомологическая Коллекция</h2>
+            <p class="section-subtitle">Интерактивный стенд. Каждый жук пойман с любовью к науке и воле Высшего.</p>
+            
+            <div class="counter-box">
+                <span id="bug-counter">0</span>
+                <p class="counter-label">Экземпляров в банках</p>
+            </div>
+
+            <div class="bug-box" id="bug-container">
+                </div>
+            
+            <button class="btn primary" onclick="addCustomBug()">Поймать нового жука для Лоргона 🪲</button>
+        </div>
+    </section>
+
+    <section id="interactive" class="section dark-tint">
+        <div class="container">
+            <h2 class="section-title">Интерактивный Терминал Взаимодействия</h2>
+            <p class="section-subtitle">Проверь характер Лоргона в действии. Выбирай аргументы осторожно.</p>
+            
+            <div class="interactive-grid">
+                <div class="inter-card">
+                    <h3>⚖️ Зал Вершителя Суда</h3>
+                    <p>Вы совершили проступок, противоречащий воле Высшего. Что скажете в свое оправдание?</p>
+                    <textarea id="judge-input" placeholder="Я сделал это потому, что..."></textarea>
+                    <div class="card-actions">
+                        <button class="btn small error" onclick="triggerJudge('lie')">Попытаться соврать</button>
+                        <button class="btn small success" onclick="triggerJudge('repent')">Искренне раскаяться</button>
+                    </div>
+                    <div id="judge-output-text" class="output-box"></div>
+                </div>
+
+                <div class="inter-card">
+                    <h3>💬 Семейный совет братьев</h3>
+                    <p>Лоргон опять подшучивает над Айвеном из-за Лисы. Нажмите на кнопку, чтобы применить секретное оружие.</p>
+                    <div class="status-indicator">
+                        Текущее состояние Лоргона: <strong id="lorgon-mood">Уверенно подшучивает</strong>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn small" onclick="mentionRuya()">Упомянуть Рую 🌸</button>
+                        <button class="btn small secondary" onclick="resetMood()">Успокоить Лоргона</button>
+                    </div>
+                    <div id="family-output-text" class="output-box"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Лоргон Веллер Офишиал. Все права защищены Высшим и Богиней Погребённых.</p>
+            <p class="footer-small">Ни один эльх или жесткокрылый при создании сайта физически не пострадал (но Айвен получил пару выговоров).</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

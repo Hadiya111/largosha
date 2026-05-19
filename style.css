@@ -1,0 +1,425 @@
+/* Переменные для благородной, светлой и чистой палитры */
+:root {
+    --bg-main: #fcfbfa;
+    --bg-sub: #f3f0e9;
+    --text-dark: #2d3436;
+    --text-light: #7f8c8d;
+    --gold: #c9a054;
+    --gold-light: #f5eedc;
+    --crimson: #a62626;
+    --crimson-light: #fce8e8;
+    --green: #27ae60;
+    --white: #ffffff;
+    --shadow: rgba(45, 52, 54, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    line-height: 1.7;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.text-center { text-align: center; }
+
+/* Шапка */
+header {
+    background-color: rgba(252, 251, 250, 0.95);
+    border-bottom: 1px solid rgba(201, 160, 84, 0.2);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--gold);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    margin-left: 5px;
+    vertical-align: super;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    margin-left: 25px;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* Главный экран */
+.hero {
+    position: relative;
+    height: 75vh;
+    background: url('https://images.unsplash.com/photo-1447069387593-a5de0862481e?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--text-dark);
+    padding: 0 20px;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to bottom, rgba(252,251,250,0.85) 0%, rgba(252,251,250,0.95) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 5px 15px;
+    background-color: var(--gold-light);
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 15px;
+    color: var(--text-dark);
+}
+
+.hero-sub {
+    font-size: 1.25rem;
+    color: var(--text-light);
+    margin-bottom: 35px;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s;
+    cursor: pointer;
+    border: none;
+    margin: 5px;
+}
+
+.btn.primary { background-color: var(--gold); color: var(--white); }
+.btn.primary:hover { background-color: #b08743; transform: translateY(-2px); }
+.btn.secondary { background-color: var(--text-dark); color: var(--white); }
+.btn.secondary:hover { background-color: #111; transform: translateY(-2px); }
+.btn.small { padding: 8px 16px; font-size: 0.75rem; }
+.btn.success { background-color: var(--green); color: white; }
+.btn.error { background-color: var(--crimson); color: white; }
+
+/* Секции */
+.section {
+    padding: 100px 0;
+}
+
+.dark-tint {
+    background-color: var(--bg-sub);
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-light);
+    font-style: italic;
+    margin-bottom: 60px;
+    font-size: 1.05rem;
+}
+
+/* Карточки */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--white);
+    padding: 40px 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px var(--shadow);
+    border-top: 4px solid transparent;
+    transition: all 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--gold);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+/* Цитаты */
+.quotes-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.quote-item {
+    background: var(--white);
+    padding: 25px 30px;
+    border-left: 5px solid var(--crimson);
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px var(--shadow);
+}
+
+.quote-item.reply {
+    border-left-color: var(--gold);
+    margin-left: 40px;
+    background-color: #faf8f5;
+}
+
+.quote-item.dynamic {
+    border-left-color: var(--green);
+    background-color: var(--white);
+    text-align: center;
+    padding: 40px;
+    margin-top: 40px;
+}
+
+.quote-text {
+    font-size: 1.15rem;
+    font-style: italic;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.quote-author {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-refresh {
+    margin-top: 20px;
+    background: transparent;
+    border: 1px solid var(--green);
+    color: var(--green);
+    padding: 10px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn-refresh:hover {
+    background-color: var(--green);
+    color: white;
+}
+
+/* Таблица сравнения */
+.table-wrapper {
+    overflow-x: auto;
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 10px 40px var(--shadow);
+}
+
+.compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.compare-table th, .compare-table td {
+    padding: 20px;
+    border-bottom: 1px solid #eef2f3;
+}
+
+.compare-table th {
+    background-color: #f8f9fa;
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.compare-table tr:hover {
+    background-color: #fdfdfd;
+}
+
+.gold-col {
+    background-color: rgba(201, 160, 84, 0.05);
+    font-weight: 600;
+}
+
+th.gold-col {
+    background-color: var(--gold-light) !important;
+    color: var(--gold);
+}
+
+/* Жуки */
+.counter-box {
+    margin-bottom: 40px;
+}
+
+#bug-counter {
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    line-height: 1;
+}
+
+.counter-label {
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+.bug-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    gap: 15px;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.02);
+    margin-bottom: 40px;
+    min-height: 150px;
+}
+
+.bug-item {
+    font-size: 1.8rem;
+    display: inline-block;
+    cursor: help;
+    transition: transform 0.2s;
+}
+
+.bug-item:hover {
+    transform: scale(1.3) rotate(15deg);
+}
+
+/* Интерактив */
+.interactive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 40px;
+}
+
+.inter-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px var(--shadow);
+}
+
+.inter-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.inter-card textarea {
+    width: 100%;
+    height: 100px;
+    padding: 15px;
+    margin: 20px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    resize: none;
+}
+
+.card-actions {
+    margin-bottom: 20px;
+}
+
+.status-indicator {
+    padding: 12px;
+    background: var(--bg-sub);
+    border-radius: 4px;
+    margin: 20px 0;
+    font-size: 0.95rem;
+}
+
+.output-box {
+    padding: 15px;
+    border-radius: 4px;
+    font-style: italic;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+/* Подвал */
+footer {
+    background-color: var(--text-dark);
+    color: #a0a0a0;
+    padding: 50px 0;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+footer p { margin-bottom: 10px; }
+.footer-small { font-size: 0.8rem; color: #666; }
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    header { flex-direction: column; gap: 15px; }
+    nav a { margin: 0 10px; }
+    .interactive-grid { grid-template-columns: 1fr; }
+}
